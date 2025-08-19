@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "Node 22",
+  "_version": "22.0.0",
+
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "nodenext",
+    "lib": [
+      "es2024",
+      "ESNext.Array",
+      "ESNext.Collection",
+      "ESNext.Iterator"
+    ],
+
+    "strict": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node16",
+
+    "baseUrl": ".",
+    "outDir": "dist",
+    "paths": {
+      "@root/*": ["src/*"],
+      "@shared/*": ["src/shared/*"],
+      "@modules/*": ["src/modules/*"]
+    },
+    "removeComments": true,
+    "typeRoots": ["./@types", "./node_modules/@types"]
+  },
+  "exclude": ["node_modules", "data", "dist"]
+}
